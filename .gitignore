@@ -1,0 +1,35 @@
+##################################################
+# Casa-Studios Public Release Repository
+# GitHub: https://github.com/XadosDev/Casa-Studios
+##################################################
+
+# ------------------------------------------------
+# 1. GLOBAL SYSTEM & IDE FILES (Always Ignore)
+# ------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*.zip
+*.rar
+*.7z
+.vscode/
+.idea/
+*.code-workspace
+
+# ------------------------------------------------
+# 2. IGNORE PARENT FOLDER STRUCTURE
+# ------------------------------------------------
+# This is a public release repository - ignore all parent folders
+../
+
+# ------------------------------------------------
+# 3. ALLOW RELEASE STRUCTURE
+# ------------------------------------------------
+# Allow release folders and version files
+!version.json
+!changelog.md
